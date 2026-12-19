@@ -2,7 +2,15 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { atTime, escape, intro, repoURL, scenes } from '../docs/story.mjs'
 
-const player = 'https://xoaviox.github.io/xOAviOx/?play=1'
+// GitHub renders a standalone attachment URL as a native player.
+// Each cut starts with its IST scene, visits the other four, then rolls credits.
+export const films = {
+  morning: 'https://github.com/user-attachments/assets/6189be46-bcc3-4c14-ad41-ae8528d0e716',
+  roof: 'https://github.com/user-attachments/assets/eb31ce41-ee3b-406b-a73d-5463c24aee08',
+  train: 'https://github.com/user-attachments/assets/729c4fdf-f44e-46b1-bf96-863f47220304',
+  night: 'https://github.com/user-attachments/assets/b5709a71-d585-4e56-be9a-adbede1f82e4',
+  sleep: 'https://github.com/user-attachments/assets/ac4e9a08-d432-4bdb-a19d-1cc1b3649c55'
+}
 const start = '<!-- afterhours:start -->'
 const end = '<!-- afterhours:end -->'
 
@@ -23,15 +31,8 @@ function row(s, active) {
 export function render(i) {
   const s = scenes[i]
   return `${start}
-<p align="center">
-  <a href="${player}" title="Play afterhours.avi · watch all five scenes"><picture>
-    <source media="(max-width: 560px)" srcset="assets/${s.key}-mobile.webp">
-    <img width="100%" src="assets/${s.key}.webp" alt="Play afterhours.avi — ${s.name}. ${s.alt} ${s.caption}">
-  </picture></a><br>
-  <a href="${player}" title="Play all five scenes"><picture>
-    <source media="(max-width: 560px)" srcset="assets/${s.key}-route-mobile.svg">
-    <img width="100%" src="assets/${s.key}-route.svg" alt="Stop ${i+1} of 5 · ${s.name} · Play the film"></picture></a>
-</p>
+
+${films[s.key]}
 
 <p align="center">${intro(s)}</p>
 

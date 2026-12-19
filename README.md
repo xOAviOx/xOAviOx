@@ -1,13 +1,6 @@
 <!-- afterhours:start -->
-<p align="center">
-  <a href="https://xoaviox.github.io/xOAviOx/?play=1" title="Play afterhours.avi · watch all five scenes"><picture>
-    <source media="(max-width: 560px)" srcset="assets/roof-mobile.webp">
-    <img width="100%" src="assets/roof.webp" alt="Play afterhours.avi — Rooftop. Taking a break beneath towering summer clouds. out of office.">
-  </picture></a><br>
-  <a href="https://xoaviox.github.io/xOAviOx/?play=1" title="Play all five scenes"><picture>
-    <source media="(max-width: 560px)" srcset="assets/roof-route-mobile.svg">
-    <img width="100%" src="assets/roof-route.svg" alt="Stop 2 of 5 · Rooftop · Play the film"></picture></a>
-</p>
+
+https://github.com/user-attachments/assets/eb31ce41-ee3b-406b-a73d-5463c24aee08
 
 <p align="center">i’m avi. i mapped <a href="https://github.com/xOAviOx/sheetalAI" title="SheetalAI — heat maps from satellite data">city heat from space</a> and turned <a href="https://github.com/xOAviOx/bmu-3d-campus-tour" title="BMU Campus Explorer — a 3D campus treasure hunt">my campus into a game</a>.</p>
 

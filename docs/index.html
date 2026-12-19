@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1117">
+  <meta name="description" content="A day in five scenes, with fifteen projects by Avi Shukla.">
+  <title>afterhours.avi — Avi Shukla</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="story.css">
+  <link rel="modulepreload" href="story.mjs">
+  <link rel="preload" href="fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" src="player.mjs"></script>
+</head>
+<body>
+<main id="readme">
+  <header><a href="https://github.com/xOAviOx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> xOAviOx</a>
+    <span class="clock"><span id="clock"></span> IST</span>
+  </header>
+  <section class="story" aria-label="Afterhours by Avi Shukla">
+    <div class="still">
+      <img class="stillimage" src="art/morning.webp" width="2172" height="724" alt="Coffee at the open window in early sunshine.">
+      <img class="stillimage" src="art/roof.webp" width="2172" height="724" alt="Taking a break beneath towering summer clouds.">
+      <img class="stillimage" src="art/train.webp" width="2172" height="724" alt="On a train crossing the river at sunset.">
+      <img class="stillimage" src="art/night.webp" width="2172" height="724" alt="Coding by the open window above the city.">
+      <img class="stillimage" src="art/sleep.webp" width="2172" height="724" alt="Asleep beside the keyboard as the rain comes down.">
+      <div class="ambience" aria-hidden="true"></div>
+      <div class="recrow"><div><i></i>REC</div><div class="counter"><span id="time">18:42</span> <svg viewBox="0 0 28 14" fill="none"><rect x="1" y="1" width="23" height="12" rx="1.6" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="M25.5 4.5h2v5h-2z"/><path id="charge" fill="currentColor" d="M3.5 3.5h12v7h-12z"/></svg></div></div>
+      <div class="titles"><div class="wordmark">afterhours.avi</div><div class="subtitle" id="line" aria-live="polite">taking the long way home.</div></div>
+      <div class="chapter"><span id="kanji" lang="ja">終電</span><i></i><span id="num">03</span> / 05</div>
+      </div>
+    <div class="rail" aria-label="Choose a scene"><div class="track"></div><div class="distance"></div>
+      <svg viewBox="0 0 30 30" class="car" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 19V7c0-3 2-4 9-4s9 1 9 4v12c0 2-2 3-4 3H10c-2 0-4-1-4-3Z" fill="var(--paper)"/><path d="M6 8h18M6 15h18M15 8v7M13 5.6h4M10 22l-4 5m14-5 4 5M8 25h14"/><circle cx="10" cy="18.5" r="1.2" fill="currentColor" stroke="none"/><circle cx="20" cy="18.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+      <button class="stop" aria-label="First light at 07:12" data-index="0"><b></b><span>first light</span></button>
+      <button class="stop" aria-label="Rooftop at 14:06" data-index="1"><b></b><span>rooftop</span></button>
+      <button class="stop" aria-label="Last train home at 18:42" data-index="2"><b></b><span>last train home</span></button>
+      <button class="stop" aria-label="After hours at 23:47" data-index="3"><b></b><span>after hours</span></button>
+      <button class="stop" aria-label="Lights out at 03:18" data-index="4"><b></b><span>lights out</span></button>
+    </div>
+  </section>
+  <div class="hi"></div>
+  <nav aria-label="Film controls">
+    <button id="prev" aria-label="Previous scene"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5v14M19 5 8 12l11 7z"/></svg></button>
+    <button id="auto">
+      <svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4 20 12 6 20Z"/></svg>
+      <svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg>
+      <span>Play</span>
+    </button>
+    <button id="next" aria-label="Next scene"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5v14M5 5l11 7-11 7z"/></svg></button>
+  </nav>
+  <details class="credits">
+    <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>end credits<span class="credit-count">15 projects</span></summary>
+    <ol class="credits-list" aria-label="Projects by scene"></ol>
+  </details>
+  <noscript>Turn on JavaScript for playback or <a href="https://github.com/xOAviOx">visit Avi’s profile</a>.</noscript>
+</main>
+</body>
+</html>

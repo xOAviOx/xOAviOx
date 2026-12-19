@@ -1,0 +1,32 @@
+name: Afterhours
+on:
+  schedule:
+    # Local scene changes, followed by a catch-up run in case a trigger is missed.
+    - cron: '0,17 2,6,12,17,20 * * *'
+      timezone: Asia/Kolkata
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: afterhours-readme
+  cancel-in-progress: false
+
+jobs:
+  scene:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Set the scene for the current time in India
+        run: |
+          node scripts/test.mjs
+          node scripts/profile.mjs
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md
+          git commit -m "Set the current afterhours scene"
+          git push origin HEAD:main

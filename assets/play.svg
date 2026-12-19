@@ -97,7 +97,7 @@
     <text y="31" text-anchor="middle" font-size="14" letter-spacing="0" color="var(--soft)">after hours</text>
   </g>
   <g transform="translate(796 352)" color="var(--soft)">
-    
+
     <circle r="4.6" stroke="currentColor" stroke-width="1.5" fill="none"/>
     <text y="31" text-anchor="middle" font-size="14" letter-spacing="0" color="var(--soft)">lights out</text>
   </g>
@@ -146,7 +146,7 @@
     <text y="31" text-anchor="middle" font-size="14" letter-spacing="0" color="var(--soft)">after hours</text>
   </g>
   <g transform="translate(796 352)" color="var(--soft)">
-    
+
     <circle r="4.6" stroke="currentColor" stroke-width="1.5" fill="none"/>
     <text y="31" text-anchor="middle" font-size="14" letter-spacing="0" color="var(--soft)">lights out</text>
   </g>
@@ -195,7 +195,7 @@
     <text y="31" text-anchor="middle" font-size="14" letter-spacing="0" color="var(--soft)">after hours</text>
   </g>
   <g transform="translate(796 352)" color="var(--soft)">
-    
+
     <circle r="4.6" stroke="currentColor" stroke-width="1.5" fill="none"/>
     <text y="31" text-anchor="middle" font-size="14" letter-spacing="0" color="var(--soft)">lights out</text>
   </g>
@@ -244,7 +244,7 @@
     <text y="31" text-anchor="middle" font-size="14" letter-spacing="0" color="currentColor">after hours</text>
   </g>
   <g transform="translate(796 352)" color="var(--soft)">
-    
+
     <circle r="4.6" stroke="currentColor" stroke-width="1.5" fill="none"/>
     <text y="31" text-anchor="middle" font-size="14" letter-spacing="0" color="var(--soft)">lights out</text>
   </g>
@@ -293,7 +293,7 @@
     <text y="31" text-anchor="middle" font-size="14" letter-spacing="0" color="var(--soft)">after hours</text>
   </g>
   <g transform="translate(796 352)" color="var(--p4)">
-    
+
     <circle r="6" stroke="currentColor" stroke-width="1.5" fill="currentColor"/>
     <text y="31" text-anchor="middle" font-size="14" letter-spacing="0" color="currentColor">lights out</text>
   </g>

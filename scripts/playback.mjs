@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { escape, scenes } from '../docs/story.mjs'
 
 const read = (path, encoding = 'base64') => readFileSync(new URL('../docs/' + path, import.meta.url), encoding)
-const write = (name, source) => writeFileSync(new URL('../assets/' + name + '.svg', import.meta.url), source)
+const write = (name, source) => writeFileSync(new URL('../assets/' + name + '.svg', import.meta.url), source.replace(/[ \t]+$/gm, ''))
 const car = read('icon.svg','utf8').replace(/^<svg[^>]+>/,'').replace('</svg>','').trim()
   .replaceAll('#ffa973','currentColor').replace('#0d1117','none')
 const art = scenes.map(s => read('art/' + s.key + '.webp'))

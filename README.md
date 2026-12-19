@@ -12,7 +12,7 @@
 <summary title="Play all five scenes on this profile"><kbd>&nbsp; Play all &nbsp;</kbd></summary>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/play-mobile.svg">
-  <img width="100%" src="assets/play.svg" alt="A day with Avi, from first light to lights out. Each scene has a different introduction. Project links are in the end credits.">
+  <img width="100%" src="assets/play.svg" alt="A day with Avi. First light. i’m avi. i taught a phone to count reps and a webcam to play music. Rooftop. i’m avi. i mapped city heat from space and turned my campus into a game. Last train home. i’m avi. i put a language model in a tab and a tiny cloud on one server. After hours. i’m avi. i run coding agents in parallel and edit video by deleting words. Lights out. i’m avi. i built a paper hedge fund and workflows that wake up after a crash. Project links are in the end credits.">
 </picture>
 </details>
 <details>

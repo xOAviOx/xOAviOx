@@ -97,7 +97,7 @@
     <text y="44" text-anchor="middle" font-size="25" letter-spacing="-1" color="var(--soft)">after hours</text>
   </g>
   <g transform="translate(810 464)" color="var(--soft)">
-    
+
     <circle r="6" stroke="currentColor" stroke-width="3" fill="none"/>
     <text y="44" text-anchor="middle" font-size="25" letter-spacing="-1" color="var(--soft)">lights out</text>
   </g>
@@ -146,7 +146,7 @@
     <text y="44" text-anchor="middle" font-size="25" letter-spacing="-1" color="var(--soft)">after hours</text>
   </g>
   <g transform="translate(810 464)" color="var(--soft)">
-    
+
     <circle r="6" stroke="currentColor" stroke-width="3" fill="none"/>
     <text y="44" text-anchor="middle" font-size="25" letter-spacing="-1" color="var(--soft)">lights out</text>
   </g>
@@ -195,7 +195,7 @@
     <text y="44" text-anchor="middle" font-size="25" letter-spacing="-1" color="var(--soft)">after hours</text>
   </g>
   <g transform="translate(810 464)" color="var(--soft)">
-    
+
     <circle r="6" stroke="currentColor" stroke-width="3" fill="none"/>
     <text y="44" text-anchor="middle" font-size="25" letter-spacing="-1" color="var(--soft)">lights out</text>
   </g>
@@ -244,7 +244,7 @@
     <text y="44" text-anchor="middle" font-size="25" letter-spacing="-1" color="currentColor">after hours</text>
   </g>
   <g transform="translate(810 464)" color="var(--soft)">
-    
+
     <circle r="6" stroke="currentColor" stroke-width="3" fill="none"/>
     <text y="44" text-anchor="middle" font-size="25" letter-spacing="-1" color="var(--soft)">lights out</text>
   </g>
@@ -293,7 +293,7 @@
     <text y="44" text-anchor="middle" font-size="25" letter-spacing="-1" color="var(--soft)">after hours</text>
   </g>
   <g transform="translate(810 464)" color="var(--p4)">
-    
+
     <circle r="9" stroke="currentColor" stroke-width="3" fill="currentColor"/>
     <text y="44" text-anchor="middle" font-size="25" letter-spacing="-1" color="currentColor">lights out</text>
   </g>
@@ -318,76 +318,76 @@
   <g transform="translate(0 94)">
     <path d="M30 -33H870" stroke="var(--track)" opacity=".44"/>
     <text x="32" color="var(--p0)" font-size="24">07:12 · first light</text>
-    
+
     <g transform="translate(32 45)">
       <text class="sub" text-anchor="start" style="font-weight:600" font-size="27">Plumb</text>
-      
+
     </g><g transform="translate(450 45)">
       <text class="sub" text-anchor="middle" style="font-weight:600" font-size="27">HAWA</text>
-      
+
     </g><g transform="translate(868 45)">
       <text class="sub" text-anchor="end" style="font-weight:600" font-size="27">Folio</text>
-      
+
     </g>
   </g>
 <g transform="translate(0 199)">
     <path d="M30 -33H870" stroke="var(--track)" opacity=".44"/>
     <text x="32" color="var(--p1)" font-size="24">14:06 · rooftop</text>
-    
+
     <g transform="translate(32 45)">
       <text class="sub" text-anchor="start" style="font-weight:600" font-size="27">SheetalAI</text>
-      
+
     </g><g transform="translate(450 45)">
       <text class="sub" text-anchor="middle" style="font-weight:600" font-size="27">BMU Campus Explorer</text>
-      
+
     </g><g transform="translate(868 45)">
       <text class="sub" text-anchor="end" style="font-weight:600" font-size="27">ArenaIQ</text>
-      
+
     </g>
   </g>
 <g transform="translate(0 304)">
     <path d="M30 -33H870" stroke="var(--track)" opacity=".44"/>
     <text x="32" color="var(--p2)" font-size="24">18:42 · last train home</text>
-    
+
     <g transform="translate(32 45)">
       <text class="sub" text-anchor="start" style="font-weight:600" font-size="27">Tabby</text>
-      
+
     </g><g transform="translate(450 45)">
       <text class="sub" text-anchor="middle" style="font-weight:600" font-size="27">Gantry</text>
-      
+
     </g><g transform="translate(868 45)">
       <text class="sub" text-anchor="end" style="font-weight:600" font-size="27">yap-lang</text>
-      
+
     </g>
   </g>
 <g transform="translate(0 409)">
     <path d="M30 -33H870" stroke="var(--track)" opacity=".44"/>
     <text x="32" color="var(--p3)" font-size="24">23:47 · after hours</text>
-    
+
     <g transform="translate(32 45)">
       <text class="sub" text-anchor="start" style="font-weight:600" font-size="27">Maestro</text>
-      
+
     </g><g transform="translate(450 45)">
       <text class="sub" text-anchor="middle" style="font-weight:600" font-size="27">aicut</text>
-      
+
     </g><g transform="translate(868 45)">
       <text class="sub" text-anchor="end" style="font-weight:600" font-size="27">Rivet</text>
-      
+
     </g>
   </g>
 <g transform="translate(0 514)">
     <path d="M30 -33H870" stroke="var(--track)" opacity=".44"/>
     <text x="32" color="var(--p4)" font-size="24">03:18 · lights out</text>
-    
+
     <g transform="translate(32 45)">
       <text class="sub" text-anchor="start" style="font-weight:600" font-size="27">AI Hedge Fund</text>
-      
+
     </g><g transform="translate(450 45)">
       <text class="sub" text-anchor="middle" style="font-weight:600" font-size="27">Keel</text>
-      
+
     </g><g transform="translate(868 45)">
       <text class="sub" text-anchor="end" style="font-weight:600" font-size="27">Optera</text>
-      
+
     </g>
   </g>
   <text x="450" y="613" text-anchor="middle" font-size="26" color="var(--soft)">thanks for riding along.</text>

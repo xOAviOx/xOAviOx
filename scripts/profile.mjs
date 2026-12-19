@@ -26,6 +26,10 @@ function picture(name, alt) {
 </picture>`
 }
 
+const transcript = 'A day with Avi. ' + scenes.map(s =>
+  s.name + '. ' + s.sentence.replace(/[\[\]]/g, '')
+).join(' ') + ' Project links are in the end credits.'
+
 // The two views share a disclosure group so the animation replaces the
 // live artwork. Credits can be expanded independently in either view.
 export function render(i) {
@@ -39,7 +43,7 @@ export function render(i) {
 </details>
 <details name="afterhours">
 <summary title="Play all five scenes on this profile"><kbd>&nbsp; Play all &nbsp;</kbd></summary>
-${picture('play', 'A day with Avi, from first light to lights out. Each scene has a different introduction. Project links are in the end credits.')}
+${picture('play', transcript)}
 </details>
 <details>
 <summary><samp>end credits &nbsp;·&nbsp; 15 projects</samp></summary>

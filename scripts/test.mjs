@@ -28,6 +28,7 @@ for (const [i, s] of scenes.entries()) {
   assert.equal(doc.match(/name="afterhours"/g).length,2)
   assert.equal(doc.match(/<details [^>]* open>/g).length,1)
   assert.ok(doc.includes('assets/'+s.key+'.svg') && doc.includes('assets/play.svg'))
+  for (const scene of scenes) assert.ok(doc.includes(scene.sentence.replace(/[\[\]]/g, '')))
   assert.ok(!/user-attachments|<video|github\.io|\.mp4/.test(doc))
   assert.equal(intro(s).match(/<a href/g).length,2)
   assert.equal(new Set(doc.split('<details>')[1].match(/https:\/\/github.com\/xOAviOx\/[\w-]+/g)).size,15)

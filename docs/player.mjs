@@ -33,6 +33,11 @@ const clock = new Intl.DateTimeFormat('en-GB', {
 let selected = -1
 let mode = 'live'
 let timer
+let playback = 0
+const frames = [...$$('.stillimage')].map(image => image.decode().catch(() => {
+  // A missing still should not block the rest of the story.
+  image.hidden = true
+}))
 
 $('.hi').innerHTML = scenes.map(s =>
   '<span class="aside-line" hidden>' + intro(s) + '</span>'
@@ -78,7 +83,8 @@ function show(index) {
   ambient(s.key)
 }
 
-function switchMode(next) {
+async function switchMode(next) {
+  const run = ++playback
   clearTimeout(timer)
   mode = next
   player.setAttribute('aria-pressed', mode === 'playing')
@@ -86,8 +92,14 @@ function switchMode(next) {
     playing:'Pause', paused:'Resume', ended:'Replay', live:'Play', manual:'Play'
   })[mode]
   if (mode === 'playing' && !document.hidden) {
-    timer = setTimeout(() => {
+    // Count only time with art on screen. A pause or a manual selection
+    // invalidates both waits, even if the network request is still pending.
+    await frames[selected]
+    if (run !== playback) return
+    timer = setTimeout(async () => {
       if (selected + 1 < scenes.length) {
+        await frames[selected + 1]
+        if (run !== playback) return
         show(selected+1)
         switchMode('playing')
       } else {

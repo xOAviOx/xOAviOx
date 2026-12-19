@@ -2,55 +2,40 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { atTime, escape, intro, repoURL, scenes } from '../docs/story.mjs'
 
+const player = 'https://xoaviox.github.io/xOAviOx/?play=1'
 const start = '<!-- afterhours:start -->'
 const end = '<!-- afterhours:end -->'
 
-function row(s, active) {
-  const label = s.time + (active ? ' &nbsp;●&nbsp; ' : ' &nbsp;·&nbsp; ') + s.name.toLowerCase()
-  const cells = s.projects.map(([repo, name, detail]) =>
-    '    <td align="center"><a href="' + repoURL(repo) + '"><strong>' + escape(name) +
-    '</strong></a><br><sub>' + escape(detail) + '</sub></td>'
+// Keep long names from wrapping away from their scene on small screens.
+const shortNames = { 'bmu-3d-campus-tour': 'BMU Tour' }
+
+function credits(s) {
+  const links = s.projects.map(([repo, name, detail]) =>
+    '<a href="' + repoURL(repo) + '" title="' + escape(name + ' — ' + detail) + '">' + escape(shortNames[repo] ?? name) + '</a>'
   )
-  return [
-    '  <tr><td colspan="3" align="center"><samp>' + label + '</samp></td></tr>',
-    '  <tr>',
-    ...cells,
-    '  </tr>'
-  ].join('\n')
+  return '<p><samp>' + s.time + ' &nbsp;·&nbsp; ' + escape(s.name.toLowerCase()) +
+    '</samp><br>\n' + links.join(' &nbsp;·&nbsp; ') + '</p>'
 }
 
-function picture(name, alt) {
-  return `<picture>
-  <source media="(max-width: 600px)" srcset="assets/${name}-mobile.svg">
-  <img width="100%" src="assets/${name}.svg" alt="${escape(alt)}">
-</picture>`
-}
-
-const transcript = 'A day with Avi. ' + scenes.map(s =>
-  s.name + '. ' + s.sentence.replace(/[\[\]]/g, '')
-).join(' ') + ' Project links are in the end credits.'
-
-// The two views share a disclosure group so the animation replaces the
-// live artwork. Credits can be expanded independently in either view.
 export function render(i) {
   const s = scenes[i]
   return `${start}
+<p align="center">
+  <a href="${player}" title="Play afterhours.avi · watch all five scenes"><picture>
+    <source media="(max-width: 600px)" srcset="assets/${s.key}-mobile.webp">
+    <img width="100%" src="assets/${s.key}.webp" alt="Play afterhours.avi — ${s.name}. ${s.alt} ${s.caption}">
+  </picture><br><picture>
+    <source media="(max-width: 600px)" srcset="assets/${s.key}-route-mobile.svg">
+    <img width="100%" src="assets/${s.key}-route.svg" alt="Stop ${i+1} of 5 · ${s.name}"></picture></a>
+</p>
+
+<p align="center">${intro(s)}</p>
+
 <div align="center">
-<details name="afterhours" open>
-<summary title="Show the current scene in India"><samp>now &nbsp;·&nbsp; IST</samp></summary>
-<p>${picture(s.key, 'afterhours.avi — ' + s.name + '. ' + s.alt + ' ' + s.caption)}</p>
-<p>${intro(s)}</p>
-</details>
-<details name="afterhours">
-<summary title="Play all five scenes on this profile"><kbd>&nbsp; Play all &nbsp;</kbd></summary>
-${picture('play', transcript)}
-</details>
 <details>
-<summary><samp>end credits &nbsp;·&nbsp; 15 projects</samp></summary>
+<summary title="See all 15 projects"><samp>end credits</samp></summary>
 <br>
-<table>
-${scenes.map((item, j) => row(item, j === i)).join('\n')}
-</table>
+${scenes.map(credits).join('\n')}
 </details>
 </div>
 ${end}`

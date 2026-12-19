@@ -7,12 +7,12 @@
     .active text { font-weight:700 }
     .future { color:var(--label) }
     .active > path:first-child { stroke:var(--label) }
-    @media(max-width:570px) { text {font-size:17px; letter-spacing:-.3px} }
+    text { letter-spacing:0px }
   </style>
   <g transform="translate(104,52)" class="past">
     <path d="M10 0H163" stroke="currentColor" opacity="0.84" stroke-width="1.7" />
     <circle r="4.6" stroke="currentColor" stroke-width="1.5" fill="none"/>
-    
+
     <text y="31" fill="var(--label)">first light</text>
   </g>
   <g transform="translate(277,52)" class="active">
@@ -24,19 +24,19 @@
   <g transform="translate(450,52)" class="future">
     <path d="M10 0H163" stroke="currentColor" opacity="0.44" stroke-width="1.7" />
     <circle r="4.6" stroke="currentColor" stroke-width="1.5" fill="none"/>
-    
+
     <text y="31" fill="var(--label)">last train home</text>
   </g>
   <g transform="translate(623,52)" class="future">
     <path d="M10 0H163" stroke="currentColor" opacity="0.44" stroke-width="1.7" />
     <circle r="4.6" stroke="currentColor" stroke-width="1.5" fill="none"/>
-    
+
     <text y="31" fill="var(--label)">after hours</text>
   </g>
   <g transform="translate(796,52)" class="future">
-    
+
     <circle r="4.6" stroke="currentColor" stroke-width="1.5" fill="none"/>
-    
+
     <text y="31" fill="var(--label)">lights out</text>
   </g>
 </svg>

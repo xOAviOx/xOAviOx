@@ -11,7 +11,7 @@ for (let min = 0; min < 1440; min++) {
 }
 for (const [i, s] of scenes.entries()) {
   const doc = render(i)
-  for (const suffix of ['.webp', '-mobile.webp', '-route.svg']) {
+  for (const suffix of ['.webp', '-mobile.webp', '-route.svg', '-route-mobile.svg']) {
     const asset = 'assets/' + s.key + suffix
     assert.ok(doc.includes(asset) && existsSync(new URL('../' + asset, import.meta.url)))
   }

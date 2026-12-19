@@ -7,14 +7,14 @@ const start = '<!-- afterhours:start -->'
 const end = '<!-- afterhours:end -->'
 
 function row(s, active) {
-  const time = active ? '<strong>' + s.time + ' ●</strong>' : s.time
+  const label = s.time + (active ? ' &nbsp;●&nbsp; ' : ' &nbsp;·&nbsp; ') + s.name.toLowerCase()
   const cells = s.projects.map(([repo, name, detail]) =>
-    '    <td align="left"><a href="' + repoURL(repo) + '"><strong>' + escape(name) +
+    '    <td align="center"><a href="' + repoURL(repo) + '"><strong>' + escape(name) +
     '</strong></a><br><sub>' + escape(detail) + '</sub></td>'
   )
   return [
+    '  <tr><td colspan="3" align="center"><samp>' + label + '</samp></td></tr>',
     '  <tr>',
-    '    <td align="left"><samp>' + time + '</samp><br><sub>' + s.name.toLowerCase() + '</sub></td>',
     ...cells,
     '  </tr>'
   ].join('\n')
@@ -28,7 +28,9 @@ export function render(i) {
     <source media="(max-width: 560px)" srcset="assets/${s.key}-mobile.webp">
     <img width="100%" src="assets/${s.key}.webp" alt="Play afterhours.avi — ${s.name}. ${s.alt} ${s.caption}">
   </picture></a><br>
-  <a href="${player}" title="Play all five scenes"><img width="100%" src="assets/${s.key}-route.svg" alt="Stop ${i+1} of 5 · ${s.name} · Play the film"></a>
+  <a href="${player}" title="Play all five scenes"><picture>
+    <source media="(max-width: 560px)" srcset="assets/${s.key}-route-mobile.svg">
+    <img width="100%" src="assets/${s.key}-route.svg" alt="Stop ${i+1} of 5 · ${s.name} · Play the film"></picture></a>
 </p>
 
 <p align="center">${intro(s)}</p>

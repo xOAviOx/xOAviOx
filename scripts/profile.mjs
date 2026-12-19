@@ -2,15 +2,6 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { atTime, escape, intro, repoURL, scenes } from '../docs/story.mjs'
 
-// GitHub renders a standalone attachment URL as a native player.
-// Each cut starts with its IST scene, visits the other four, then rolls credits.
-export const films = {
-  morning: 'https://github.com/user-attachments/assets/6189be46-bcc3-4c14-ad41-ae8528d0e716',
-  roof: 'https://github.com/user-attachments/assets/eb31ce41-ee3b-406b-a73d-5463c24aee08',
-  train: 'https://github.com/user-attachments/assets/729c4fdf-f44e-46b1-bf96-863f47220304',
-  night: 'https://github.com/user-attachments/assets/b5709a71-d585-4e56-be9a-adbede1f82e4',
-  sleep: 'https://github.com/user-attachments/assets/ac4e9a08-d432-4bdb-a19d-1cc1b3649c55'
-}
 const start = '<!-- afterhours:start -->'
 const end = '<!-- afterhours:end -->'
 
@@ -28,15 +19,28 @@ function row(s, active) {
   ].join('\n')
 }
 
+function picture(name, alt) {
+  return `<picture>
+  <source media="(max-width: 600px)" srcset="assets/${name}-mobile.svg">
+  <img width="100%" src="assets/${name}.svg" alt="${escape(alt)}">
+</picture>`
+}
+
+// The two views share a disclosure group so the animation replaces the
+// live artwork. Credits can be expanded independently in either view.
 export function render(i) {
   const s = scenes[i]
   return `${start}
-
-${films[s.key]}
-
-<p align="center">${intro(s)}</p>
-
 <div align="center">
+<details name="afterhours" open>
+<summary title="Show the current scene in India"><samp>now &nbsp;·&nbsp; IST</samp></summary>
+<p>${picture(s.key, 'afterhours.avi — ' + s.name + '. ' + s.alt + ' ' + s.caption)}</p>
+<p>${intro(s)}</p>
+</details>
+<details name="afterhours">
+<summary title="Play all five scenes on this profile"><kbd>&nbsp; Play all &nbsp;</kbd></summary>
+${picture('play', 'A day with Avi, from first light to lights out. Each scene has a different introduction. Project links are in the end credits.')}
+</details>
 <details>
 <summary><samp>end credits &nbsp;·&nbsp; 15 projects</samp></summary>
 <br>

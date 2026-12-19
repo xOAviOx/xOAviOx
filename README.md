@@ -1,10 +1,20 @@
 <!-- afterhours:start -->
-
-https://github.com/user-attachments/assets/eb31ce41-ee3b-406b-a73d-5463c24aee08
-
-<p align="center">i’m avi. i mapped <a href="https://github.com/xOAviOx/sheetalAI" title="SheetalAI — heat maps from satellite data">city heat from space</a> and turned <a href="https://github.com/xOAviOx/bmu-3d-campus-tour" title="BMU Campus Explorer — a 3D campus treasure hunt">my campus into a game</a>.</p>
-
 <div align="center">
+<details name="afterhours" open>
+<summary title="Show the current scene in India"><samp>now &nbsp;·&nbsp; IST</samp></summary>
+<p><picture>
+  <source media="(max-width: 600px)" srcset="assets/roof-mobile.svg">
+  <img width="100%" src="assets/roof.svg" alt="afterhours.avi — Rooftop. Taking a break beneath towering summer clouds. out of office.">
+</picture></p>
+<p>i’m avi. i mapped <a href="https://github.com/xOAviOx/sheetalAI" title="SheetalAI — heat maps from satellite data">city heat from space</a> and turned <a href="https://github.com/xOAviOx/bmu-3d-campus-tour" title="BMU Campus Explorer — a 3D campus treasure hunt">my campus into a game</a>.</p>
+</details>
+<details name="afterhours">
+<summary title="Play all five scenes on this profile"><kbd>&nbsp; Play all &nbsp;</kbd></summary>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/play-mobile.svg">
+  <img width="100%" src="assets/play.svg" alt="A day with Avi, from first light to lights out. Each scene has a different introduction. Project links are in the end credits.">
+</picture>
+</details>
 <details>
 <summary><samp>end credits &nbsp;·&nbsp; 15 projects</samp></summary>
 <br>

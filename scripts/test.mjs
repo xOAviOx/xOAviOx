@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { atTime, intro, scenes } from '../docs/story.mjs'
-import { films, update, render } from './profile.mjs'
+import { readFileSync } from 'node:fs'
+import { update, render } from './profile.mjs'
 
 const midnight = Date.parse('2026-12-19T00:00:00+05:30')
 for (let min = 0; min < 1440; min++) {
@@ -8,13 +9,26 @@ for (let min = 0; min < 1440; min++) {
   const expected = hour < 2 ? 3 : hour < 6 ? 4 : hour < 12 ? 0 : hour < 17 ? 1 : hour < 20 ? 2 : 3
   assert.equal(atTime(new Date(midnight + 60000*min)), expected, 'minute ' + min)
 }
-assert.equal(new Set(Object.values(films)).size, scenes.length)
+function svg(key) {
+  return readFileSync(new URL('../assets/' + key + '.svg', import.meta.url), 'utf8')
+}
+for (const suffix of ['', '-mobile']) {
+  const loop = svg('play' + suffix)
+  assert.equal(loop.match(/class="shot s/g).length, scenes.length)
+  assert.ok(loop.includes('END CREDITS'))
+  for (const s of scenes) {
+    assert.ok(svg(s.key + suffix).includes(s.caption))
+    assert.ok(loop.includes(s.caption))
+    for (const [,phrase] of s.sentence.matchAll(/\[([^\]]+)\]/g)) assert.ok(loop.includes(phrase))
+    for (const [,name] of s.projects) assert.ok(loop.includes(name))
+  }
+}
 for (const [i, s] of scenes.entries()) {
   const doc = render(i)
-  assert.match(films[s.key], /^https:\/\/github\.com\/user-attachments\/assets\/[a-f0-9-]{36}$/)
-  assert.equal(doc.split('\n\n')[1], films[s.key])
-  assert.equal(doc.match(/github\.com\/user-attachments\//g).length, 1)
-  assert.ok(!doc.includes('github.io') && !doc.includes('?play='))
+  assert.equal(doc.match(/name="afterhours"/g).length,2)
+  assert.equal(doc.match(/<details [^>]* open>/g).length,1)
+  assert.ok(doc.includes('assets/'+s.key+'.svg') && doc.includes('assets/play.svg'))
+  assert.ok(!/user-attachments|<video|github\.io|\.mp4/.test(doc))
   assert.equal(intro(s).match(/<a href/g).length,2)
   assert.equal(new Set(doc.split('<details>')[1].match(/https:\/\/github.com\/xOAviOx\/[\w-]+/g)).size,15)
   assert.ok(doc.includes(intro(s)))

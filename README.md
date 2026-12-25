@@ -1,14 +1,14 @@
 <!-- afterhours:start -->
 <p align="center">
   <a href="https://xoaviox.github.io/xOAviOx/?play=1" title="Play afterhours.avi · watch all five scenes"><picture>
-    <source media="(max-width: 600px)" srcset="assets/morning-mobile.webp">
-    <img width="100%" src="assets/morning.webp" alt="Play afterhours.avi — First light. Coffee at the open window in early sunshine. morning already?">
+    <source media="(max-width: 600px)" srcset="assets/roof-mobile.webp">
+    <img width="100%" src="assets/roof.webp" alt="Play afterhours.avi — Rooftop. Taking a break beneath towering summer clouds. out of office.">
   </picture><br><picture>
-    <source media="(max-width: 600px)" srcset="assets/morning-route-mobile.svg">
-    <img width="100%" src="assets/morning-route.svg" alt="Stop 1 of 5 · First light"></picture></a>
+    <source media="(max-width: 600px)" srcset="assets/roof-route-mobile.svg">
+    <img width="100%" src="assets/roof-route.svg" alt="Stop 2 of 5 · Rooftop"></picture></a>
 </p>
 
-<p align="center">i’m avi. i taught a phone to <a href="https://github.com/xOAviOx/plumb" title="Plumb — barbell tracking on a phone">count reps</a> and a webcam to <a href="https://github.com/xOAviOx/hawa" title="HAWA — a synth you play in the air">play music</a>.</p>
+<p align="center">i’m avi. i mapped <a href="https://github.com/xOAviOx/sheetalAI" title="SheetalAI — heat maps from satellite data">city heat from space</a> and turned <a href="https://github.com/xOAviOx/bmu-3d-campus-tour" title="BMU Campus Explorer — a 3D campus treasure hunt">my campus into a game</a>.</p>
 
 <div align="center">
 <details>

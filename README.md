@@ -1,14 +1,14 @@
 <!-- afterhours:start -->
 <p align="center">
   <a href="https://xoaviox.github.io/xOAviOx/?play=1" title="Play afterhours.avi · watch all five scenes"><picture>
-    <source media="(max-width: 600px)" srcset="assets/sleep-mobile.webp">
-    <img width="100%" src="assets/sleep.webp" alt="Play afterhours.avi — Lights out. Asleep beside the keyboard as the rain comes down. fell asleep again.">
+    <source media="(max-width: 600px)" srcset="assets/roof-mobile.webp">
+    <img width="100%" src="assets/roof.webp" alt="Play afterhours.avi — Rooftop. Taking a break beneath towering summer clouds. out of office.">
   </picture><br><picture>
-    <source media="(max-width: 600px)" srcset="assets/sleep-route-mobile.svg">
-    <img width="100%" src="assets/sleep-route.svg" alt="Stop 5 of 5 · Lights out"></picture></a>
+    <source media="(max-width: 600px)" srcset="assets/roof-route-mobile.svg">
+    <img width="100%" src="assets/roof-route.svg" alt="Stop 2 of 5 · Rooftop"></picture></a>
 </p>
 
-<p align="center">i’m avi. i built <a href="https://github.com/xOAviOx/ai-hedge-fund" title="AI Hedge Fund — simulated trades with live data">a paper hedge fund</a> and <a href="https://github.com/xOAviOx/keel" title="Keel — jobs that resume after a crash">workflows that wake up after a crash</a>.</p>
+<p align="center">i’m avi. i mapped <a href="https://github.com/xOAviOx/sheetalAI" title="SheetalAI — heat maps from satellite data">city heat from space</a> and turned <a href="https://github.com/xOAviOx/bmu-3d-campus-tour" title="BMU Campus Explorer — a 3D campus treasure hunt">my campus into a game</a>.</p>
 
 <div align="center">
 <details>

@@ -1,14 +1,14 @@
 <!-- afterhours:start -->
 <p align="center">
   <a href="https://xoaviox.github.io/xOAviOx/?play=1" title="Play afterhours.avi · watch all five scenes"><picture>
-    <source media="(max-width: 600px)" srcset="assets/train-mobile.webp">
-    <img width="100%" src="assets/train.webp" alt="Play afterhours.avi — Last train home. On a train crossing the river at sunset. taking the long way home.">
+    <source media="(max-width: 600px)" srcset="assets/night-mobile.webp">
+    <img width="100%" src="assets/night.webp" alt="Play afterhours.avi — After hours. Coding by the open window above the city. just one more commit.">
   </picture><br><picture>
-    <source media="(max-width: 600px)" srcset="assets/train-route-mobile.svg">
-    <img width="100%" src="assets/train-route.svg" alt="Stop 3 of 5 · Last train home"></picture></a>
+    <source media="(max-width: 600px)" srcset="assets/night-route-mobile.svg">
+    <img width="100%" src="assets/night-route.svg" alt="Stop 4 of 5 · After hours"></picture></a>
 </p>
 
-<p align="center">i’m avi. i put <a href="https://github.com/xOAviOx/tabby" title="Tabby — 19 handwritten GPU kernels">a language model in a tab</a> and <a href="https://github.com/xOAviOx/gantry" title="Gantry — zero-downtime deploys">a tiny cloud on one server</a>.</p>
+<p align="center">i’m avi. i <a href="https://github.com/xOAviOx/maestro" title="Maestro — one Git worktree per agent">run coding agents in parallel</a> and <a href="https://github.com/xOAviOx/aicut" title="aicut — edit video like a text file">edit video by deleting words</a>.</p>
 
 <div align="center">
 <details>

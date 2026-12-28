@@ -1,14 +1,14 @@
 <!-- afterhours:start -->
 <p align="center">
   <a href="https://xoaviox.github.io/xOAviOx/?play=1" title="Play afterhours.avi · watch all five scenes"><picture>
-    <source media="(max-width: 600px)" srcset="assets/night-mobile.webp">
-    <img width="100%" src="assets/night.webp" alt="Play afterhours.avi — After hours. Coding by the open window above the city. just one more commit.">
+    <source media="(max-width: 600px)" srcset="assets/sleep-mobile.webp">
+    <img width="100%" src="assets/sleep.webp" alt="Play afterhours.avi — Lights out. Asleep beside the keyboard as the rain comes down. fell asleep again.">
   </picture><br><picture>
-    <source media="(max-width: 600px)" srcset="assets/night-route-mobile.svg">
-    <img width="100%" src="assets/night-route.svg" alt="Stop 4 of 5 · After hours"></picture></a>
+    <source media="(max-width: 600px)" srcset="assets/sleep-route-mobile.svg">
+    <img width="100%" src="assets/sleep-route.svg" alt="Stop 5 of 5 · Lights out"></picture></a>
 </p>
 
-<p align="center">i’m avi. i <a href="https://github.com/xOAviOx/maestro" title="Maestro — one Git worktree per agent">run coding agents in parallel</a> and <a href="https://github.com/xOAviOx/aicut" title="aicut — edit video like a text file">edit video by deleting words</a>.</p>
+<p align="center">i’m avi. i built <a href="https://github.com/xOAviOx/ai-hedge-fund" title="AI Hedge Fund — simulated trades with live data">a paper hedge fund</a> and <a href="https://github.com/xOAviOx/keel" title="Keel — jobs that resume after a crash">workflows that wake up after a crash</a>.</p>
 
 <div align="center">
 <details>

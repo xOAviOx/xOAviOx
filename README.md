@@ -1,14 +1,14 @@
 <!-- afterhours:start -->
 <p align="center">
   <a href="https://xoaviox.github.io/xOAviOx/?play=1" title="Play afterhours.avi · watch all five scenes"><picture>
-    <source media="(max-width: 600px)" srcset="assets/roof-mobile.webp">
-    <img width="100%" src="assets/roof.webp" alt="Play afterhours.avi — Rooftop. Taking a break beneath towering summer clouds. out of office.">
+    <source media="(max-width: 600px)" srcset="assets/night-mobile.webp">
+    <img width="100%" src="assets/night.webp" alt="Play afterhours.avi — After hours. Coding by the open window above the city. just one more commit.">
   </picture><br><picture>
-    <source media="(max-width: 600px)" srcset="assets/roof-route-mobile.svg">
-    <img width="100%" src="assets/roof-route.svg" alt="Stop 2 of 5 · Rooftop"></picture></a>
+    <source media="(max-width: 600px)" srcset="assets/night-route-mobile.svg">
+    <img width="100%" src="assets/night-route.svg" alt="Stop 4 of 5 · After hours"></picture></a>
 </p>
 
-<p align="center">i’m avi. i mapped <a href="https://github.com/xOAviOx/sheetalAI" title="SheetalAI — heat maps from satellite data">city heat from space</a> and turned <a href="https://github.com/xOAviOx/bmu-3d-campus-tour" title="BMU Campus Explorer — a 3D campus treasure hunt">my campus into a game</a>.</p>
+<p align="center">i’m avi. i <a href="https://github.com/xOAviOx/maestro" title="Maestro — one Git worktree per agent">run coding agents in parallel</a> and <a href="https://github.com/xOAviOx/aicut" title="aicut — edit video like a text file">edit video by deleting words</a>.</p>
 
 <div align="center">
 <details>
